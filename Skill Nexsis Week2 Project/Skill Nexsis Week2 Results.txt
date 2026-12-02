@@ -1,0 +1,28 @@
+Skill Nexsis – Week 2: Python for Data Analysis
+Dataset: Global Superstore 2016, Orders sheet
+
+1. Dataset basics
+Rows after cleaning: 51,290
+Columns: 24
+Exact duplicate rows found: 0
+Missing cells before cleaning: 41,296
+Missing Postal Code values retained: 41,296
+Rows removed due to missing non-postal fields: 0
+
+2. Category-wise total revenue measure (Sales)
+Category
+Technology         4.744557e+06
+Furniture          4.110452e+06
+Office Supplies    3.787493e+06
+
+3. Sorting approach
+Sorted by Region ascending, then Sales descending.
+4. Correlation matrix (Pearson)
+               Sales  Quantity  Discount  Profit  Shipping Cost
+Sales          1.000     0.314    -0.087   0.485          0.768
+Quantity       0.314     1.000    -0.020   0.104          0.272
+Discount      -0.087    -0.020     1.000  -0.316         -0.078
+Profit         0.485     0.104    -0.316   1.000          0.354
+Shipping Cost  0.768     0.272    -0.078   0.354          1.000
+
+Note: Sales is used as the revenue measure because the dataset does not have a separate Revenue column. Row ID and Postal Code are excluded from correlation because they are identifiers.
